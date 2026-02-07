@@ -1,0 +1,5 @@
+{
+  "name": "FinPulse Dashboard",
+  "description": "A comprehensive financial management tool with account tracking, general ledger, and AI-powered transaction analysis for identifying warnings and spending patterns.",
+  "requestFramePermissions": []
+}
